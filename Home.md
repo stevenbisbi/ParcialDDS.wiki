@@ -17,7 +17,7 @@ Además, el personal solo puede consultar la información físicamente desde el 
 
 Restricciones de Negocio :
 
--No se cuenta con recursos para contratar software comercial. El desarrollo debe realizarse con herramientas gratuitas o de código abierto.
+- No se cuenta con recursos para contratar software comercial. El desarrollo debe realizarse con herramientas gratuitas o de código abierto.
 - El sistema debe estar funcionando dentro de un período máximo de 2 semanas, ya que el restaurante busca aplicar mejoras de forma inmediata.
 - El sistema debe ser lo suficientemente intuitivo para que el personal del restaurante pueda usarlo sin formación técnica especializada.
 - El restaurante cuenta con un número fijo de mesas disponibles. El sistema debe considerar esta capacidad para evitar sobre reservas y garantizar que no se comprometa más espacio del disponible.

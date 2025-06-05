@@ -29,15 +29,18 @@
 
 ---
 
-## HU3:
+## HU3 (modificada):
+Como empleado del restaurante,
+quiero poder cancelar una reserva hecha por un cliente desde el sistema web,
+para liberar la mesa en caso de que el cliente no pueda asistir o haya solicitado la cancelación.
 
-**Como** cliente del restaurante,  
-**quiero** poder cancelar una reserva que hice previamente desde la página web,  
-**para** liberar la mesa en caso de que no pueda asistir.
+✅ Criterios de aceptación:
+- El empleado debe poder acceder a la lista de reservas registradas.
 
-### Criterios de aceptación:
-- El cliente debe poder acceder a sus reservas mediante un identificador o enlace seguro.
-- Debe haber un botón o enlace para cancelar la reserva.
+- Debe haber un botón o enlace para cancelar cada reserva.
+
 - Al cancelar, se debe pedir confirmación antes de eliminar la reserva.
+
 - La reserva debe eliminarse inmediatamente y dejar de aparecer en el sistema.
-- El cliente debe recibir un mensaje confirmando la cancelación exitosa.
+
+- El sistema debe mostrar un mensaje confirmando que la reserva fue cancelada con éxito.

@@ -10,7 +10,6 @@
 - El sistema debe permitir seleccionar la fecha, hora y número de personas.
 - Debe solicitar información de contacto (nombre y teléfono).
 - No debe permitir reservas fuera del horario de atención.
-- El sistema debe verificar disponibilidad antes de confirmar la reserva.
 - Al enviar la solicitud, debe mostrarse un mensaje de confirmación con los datos ingresados.
 
 ---

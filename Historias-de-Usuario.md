@@ -1,7 +1,7 @@
 
 
 ## HU1:
-
+Prioridad: Alta (H) <br/>
 **Como** cliente del restaurante,  
 **quiero** reservar una mesa desde una página web,  
 **para** no tener que llamar o ir presencialmente al local.
@@ -15,7 +15,7 @@
 ---
 
 ## HU2:
-
+Prioridad: Media (M) <br/>
 **Como** empleado del restaurante,  
 **quiero** ver una lista de todas las reservas programadas para hoy,  
 **para** organizar las mesas y estar preparado para recibir a los clientes.
@@ -30,6 +30,7 @@
 ---
 
 ## HU3 :
+Prioridad: Media (M) <br/>
 Como empleado del restaurante,
 quiero poder cancelar una reserva hecha por un cliente desde el sistema web,
 para liberar la mesa en caso de que el cliente no pueda asistir o haya solicitado la cancelación.
